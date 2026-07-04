@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Kavana K</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 112px 24px 40px;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      color: #fff;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 214, 102, 0.7), transparent 28%),
+        radial-gradient(circle at 80% 30%, rgba(79, 209, 197, 0.75), transparent 30%),
+        radial-gradient(circle at 45% 85%, rgba(255, 92, 138, 0.62), transparent 32%),
+        linear-gradient(135deg, #151329 0%, #223b5f 48%, #0b1f2a 100%);
+    }
+
+    .site-nav {
+      position: fixed;
+      top: 24px;
+      left: 50%;
+      z-index: 2;
+      display: flex;
+      gap: 10px;
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px);
+      transform: translateX(-50%);
+    }
+
+    .site-nav a {
+      min-width: 82px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      transition: background 180ms ease, color 180ms ease;
+    }
+
+    .site-nav a:hover,
+    .site-nav a[aria-current="page"] {
+      color: #0f172a;
+      background: #ffffff;
+    }
+
+    .panel {
+      width: min(92vw, 820px);
+      padding: 58px 42px;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.32);
+      backdrop-filter: blur(18px);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      margin-bottom: 20px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.17);
+      color: #f8fbff;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    h1 {
+      color: #ffe588;
+      font-size: clamp(2.6rem, 9vw, 5.8rem);
+      line-height: 0.98;
+      letter-spacing: 0;
+      text-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    p {
+      max-width: 650px;
+      margin-top: 24px;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: clamp(1rem, 2.6vw, 1.18rem);
+      line-height: 1.7;
+    }
+
+    .link-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 24px;
+      border-radius: 999px;
+      color: #0f172a;
+      background: #ffffff;
+      box-shadow: 0 16px 35px rgba(255, 255, 255, 0.24);
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .button.secondary {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 46px rgba(255, 255, 255, 0.34);
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 96px 16px 24px;
+      }
+
+      .site-nav {
+        top: 16px;
+        width: calc(100% - 32px);
+        justify-content: center;
+      }
+
+      .site-nav a {
+        min-width: 0;
+        flex: 1;
+        padding-inline: 10px;
+      }
+
+      .panel {
+        padding: 44px 22px;
+      }
+
+      .button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main class="panel" aria-labelledby="about-heading">
+    <div class="eyebrow">About this page</div>
+    <h1 id="about-heading">About Kavana K</h1>
+    <p>This is a friendly space to introduce Kavana K, share interests, and give visitors a clear sense of the person behind the homepage.</p>
+    <p>Use this page for a short bio, favorite projects, goals, or anything that helps the site feel personal and complete.</p>
+    <div class="link-row">
+      <a class="button" href="contact.html">Contact Me</a>
+      <a class="button secondary" href="index.html">Back Home</a>
+    </div>
+  </main>
+</body>
+</html>
