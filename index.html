@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hi, my name  is Kavana K</title>
+  <title>Hi, my name is Kavana K</title>
   <style>
     * {
       box-sizing: border-box;
@@ -13,8 +13,9 @@
 
     body {
       min-height: 100vh;
-      display: grid;
-      place-items: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       overflow: hidden;
       font-family: "Inter", "Segoe UI", Arial, sans-serif;
       color: #fff;
@@ -23,6 +24,39 @@
         radial-gradient(circle at 80% 30%, rgba(79, 209, 197, 0.75), transparent 30%),
         radial-gradient(circle at 45% 85%, rgba(255, 92, 138, 0.62), transparent 32%),
         linear-gradient(135deg, #151329 0%, #223b5f 48%, #0b1f2a 100%);
+    }
+
+    .site-nav {
+      position: fixed;
+      top: 24px;
+      left: 50%;
+      z-index: 2;
+      display: flex;
+      gap: 10px;
+      padding: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px);
+      transform: translateX(-50%);
+    }
+
+    .site-nav a {
+      min-width: 82px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      color: rgba(255, 255, 255, 0.86);
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      transition: background 180ms ease, color 180ms ease;
+    }
+
+    .site-nav a:hover,
+    .site-nav a[aria-current="page"] {
+      color: #0f172a;
+      background: #ffffff;
     }
 
     .sparkle {
@@ -129,6 +163,23 @@
     }
 
     @media (max-width: 560px) {
+      body {
+        padding: 96px 16px 24px;
+        overflow: auto;
+      }
+
+      .site-nav {
+        top: 16px;
+        width: calc(100% - 32px);
+        justify-content: center;
+      }
+
+      .site-nav a {
+        min-width: 0;
+        flex: 1;
+        padding-inline: 10px;
+      }
+
       .hero {
         padding: 48px 22px;
       }
@@ -140,6 +191,12 @@
   </style>
 </head>
 <body>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
   <span class="sparkle"></span>
   <span class="sparkle"></span>
   <span class="sparkle"></span>
@@ -147,9 +204,9 @@
 
   <main class="hero" aria-label="Hello world welcome message">
     <div class="badge">Fresh page loaded</div>
-    <h1>Hi <span>My name is Kavana K</span></h1>
+    <h1>Hi <span>my name is Kavana K</span></h1>
     <p>A bright, polished starter page with glass styling, soft motion, and a cheerful first impression.</p>
-    <a class="glow-button" href="#" aria-label="Start exploring this hello world page">Start Exploring</a>
+    <a class="glow-button" href="about.html" aria-label="Start exploring this website">Start Exploring</a>
   </main>
 </body>
 </html>
