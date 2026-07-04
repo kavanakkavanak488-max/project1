@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hello World</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      color: #fff;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 214, 102, 0.7), transparent 28%),
+        radial-gradient(circle at 80% 30%, rgba(79, 209, 197, 0.75), transparent 30%),
+        radial-gradient(circle at 45% 85%, rgba(255, 92, 138, 0.62), transparent 32%),
+        linear-gradient(135deg, #151329 0%, #223b5f 48%, #0b1f2a 100%);
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.85);
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .sparkle:nth-child(1) { top: 12%; left: 14%; animation-delay: 0s; }
+    .sparkle:nth-child(2) { top: 22%; right: 18%; animation-delay: 1.5s; }
+    .sparkle:nth-child(3) { bottom: 18%; left: 22%; animation-delay: 3s; }
+    .sparkle:nth-child(4) { bottom: 28%; right: 14%; animation-delay: 4.5s; }
+
+    .hero {
+      width: min(92vw, 820px);
+      padding: 64px 36px;
+      text-align: center;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.12);
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.32);
+      backdrop-filter: blur(18px);
+      position: relative;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 24px;
+      padding: 9px 15px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.17);
+      color: #f8fbff;
+      font-size: 0.9rem;
+      letter-spacing: 0;
+    }
+
+    .badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #56f0b2;
+      box-shadow: 0 0 16px #56f0b2;
+    }
+
+    h1 {
+      font-size: clamp(3rem, 12vw, 8rem);
+      line-height: 0.95;
+      letter-spacing: 0;
+      text-shadow: 0 12px 40px rgba(0, 0, 0, 0.28);
+    }
+
+    h1 span {
+      display: block;
+      color: #ffe588;
+    }
+
+    p {
+      max-width: 570px;
+      margin: 26px auto 0;
+      color: rgba(255, 255, 255, 0.84);
+      font-size: clamp(1rem, 2.6vw, 1.2rem);
+      line-height: 1.7;
+    }
+
+    .glow-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      margin-top: 34px;
+      padding: 0 24px;
+      border: 0;
+      border-radius: 999px;
+      color: #0f172a;
+      background: #ffffff;
+      box-shadow: 0 16px 35px rgba(255, 255, 255, 0.24);
+      font-size: 1rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .glow-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 22px 46px rgba(255, 255, 255, 0.34);
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.45;
+      }
+      50% {
+        transform: translateY(-24px) scale(1.4);
+        opacity: 1;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .hero {
+        padding: 48px 22px;
+      }
+
+      .badge {
+        font-size: 0.82rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <span class="sparkle"></span>
+  <span class="sparkle"></span>
+  <span class="sparkle"></span>
+  <span class="sparkle"></span>
+
+  <main class="hero" aria-label="Hello world welcome message">
+    <div class="badge">Fresh page loaded</div>
+    <h1>Hello <span>World</span></h1>
+    <p>A bright, polished starter page with glass styling, soft motion, and a cheerful first impression.</p>
+    <a class="glow-button" href="#" aria-label="Start exploring this hello world page">Start Exploring</a>
+  </main>
+</body>
+</html>
